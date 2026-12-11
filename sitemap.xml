@@ -3,18 +3,13 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>{{ '/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/providers/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/products/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/blog/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/about/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/advertise/' | absolute_url }}</loc></url>
+  {% for page in site.pages %}
+    {% unless page.url == '/sitemap.xml' or page.url == '/sitemap.html' or page.url contains '/docs/' %}
+      {% unless page.sitemap == false %}<url><loc>{{ page.url | absolute_url }}</loc></url>{% endunless %}
+    {% endunless %}
+  {% endfor %}
   {% for provider in site.providers %}<url><loc>{{ provider.url | absolute_url }}</loc></url>{% endfor %}
   {% for product in site.products %}<url><loc>{{ product.url | absolute_url }}</loc></url>{% endfor %}
   {% for category in site.data.blog_categories %}<url><loc>{{ category.id | prepend: '/blog/' | append: '/' | absolute_url }}</loc></url>{% endfor %}
   {% for post in site.posts %}<url><loc>{{ post.url | absolute_url }}</loc></url>{% endfor %}
-  {% assign legacy_paths = "25-port-server.html,Ariyun-International-Substitute.html,International-alibaba-cloud-price.html,Physical-server.html,bandwagonhost-chinese.html,bandwagonhost-why.html,bandwagonhost.html,best-cloud-storage.html,cheap-hk-cloud-server-ldmnq.html,cheap-hk-cloud-server-stability.html,cheap-hk-cloud-server-vps.html,cheap-hong-kong-vps.html,cheap-vps-cloud-server.html,cheap-vps.html,china-cloud-server.html,domestic-vps.html,hkvps.html,hongkong-High-bandwidth-server.html,hongkong-large-bandwidth-cloud-server.html,hongkong-physical-server.html,hongkong-server-50.html,hongkong-server-application-classification.html,hongkong-server-dedicated-single-hosting.html,hongkong-server-game-agent.html,hongkong-server-iplc.html,hongkong-server-list.html,hongkong-server-rubhs.html,hongkong-server-single-price.html,hongkong-server-tencent.html,hongkong-server-v2ray-2.html,hongkong-server-v2ray.html,hongkong-server-video-site.html,hongkong-server.html,large-bandwidth-1gb.html,large-bandwidth.html,recommended_airports_for_iplc_lines.html,register-national-alibaba-cloud.html,reliable-large-hard-disk-in-hong-kong.html,server-hongkong-gia.html,server.html,sitemap.html,ssr-accelerated-airport.html,virtual.html,wordpress-virtual-host.html,us/cheap-usa-virtual.html,us/cheap-usa-vps.html,us/usvps-and-hkvps.html,jp/index-netflix.html,jp/japan-independent-station.html,jp/japan-vps.html" | split: "," %}
-  {% for path in legacy_paths %}<url><loc>{{ path | prepend: "/" | absolute_url }}</loc></url>{% endfor %}
-  <url><loc>{{ '/us/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/jp/' | absolute_url }}</loc></url>
 </urlset>
