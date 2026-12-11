@@ -129,5 +129,18 @@
 /* Shared IDC ad loader for the legacy theme. */
 (function(){var l=document.createElement("link");l.rel="stylesheet";l.href="/assets/css/ad-manager.css";document.head.appendChild(l);var s=document.createElement("script");s.src="/assets/js/ad-manager.js";s.defer=true;document.body.appendChild(s);})();
 
-/* Shared IDC ad loader for legacy static pages. */
-(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="/assets/css/ad-manager.css";document.head.appendChild(l);var s=document.createElement("script");s.src="/assets/js/ad-manager.js";s.defer=true;document.body.appendChild(s);})();
+/* Shared IDC navigation and ad loader for legacy static pages. */
+(function(){
+  var menu=document.querySelector(".header-section .menu");
+  if(menu){
+    menu.innerHTML='<li><a href="/">首页</a></li>'+
+      '<li><a href="/providers/">IDC 服务商</a><ul class="submenu"><li><a href="/providers/">全部服务商</a></li><li><a href="/advertise/">品牌收录与广告合作</a></li></ul></li>'+
+      '<li><a href="/products/">IDC 产品</a><ul class="submenu"><li><a href="/products/?category=VPS">VPS 主机</a></li><li><a href="/products/?category=Cloud">云服务器</a></li><li><a href="/products/?category=Dedicated">独立服务器</a></li></ul></li>'+
+      '<li><a href="/hongkong-server-list.html">地区导航</a><ul class="submenu"><li><a href="/hongkong-server-list.html">香港</a></li><li><a href="/us/">美国</a></li><li><a href="/jp/">日本</a></li></ul></li>'+
+      '<li><a href="/blog/">Blog</a></li><li><a href="/advertise/">广告合作</a></li>';
+  }
+  var logo=document.querySelector(".header-section .logo a");
+  if(logo){logo.title="全球 IDC 服务商导航";logo.setAttribute("aria-label","全球 IDC 服务商导航首页");var img=logo.querySelector("img");if(img){img.alt="全球 IDC 服务商导航";img.title="全球 IDC 服务商导航";}}
+  var l=document.createElement("link");l.rel="stylesheet";l.href="/assets/css/ad-manager.css";document.head.appendChild(l);
+  var s=document.createElement("script");s.src="/assets/js/ad-manager.js";s.defer=true;document.body.appendChild(s);
+})();
