@@ -5,10 +5,12 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{{ '/' | absolute_url }}</loc></url>
   <url><loc>{{ '/providers/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/products/' | absolute_url }}</loc></url>
   <url><loc>{{ '/blog/' | absolute_url }}</loc></url>
   <url><loc>{{ '/about/' | absolute_url }}</loc></url>
   <url><loc>{{ '/advertise/' | absolute_url }}</loc></url>
   {% for provider in site.providers %}<url><loc>{{ provider.url | absolute_url }}</loc></url>{% endfor %}
+  {% for product in site.products %}<url><loc>{{ product.url | absolute_url }}</loc></url>{% endfor %}
   {% assign legacy_paths = "hongkong-server-list.html,hkvps.html,bandwagonhost.html,bandwagonhost-why.html,bandwagonhost-chinese.html,us/,jp/,china-cloud-server.html,Physical-server.html,large-bandwidth.html" | split: "," %}
   {% for path in legacy_paths %}<url><loc>{{ path | prepend: "/" | absolute_url }}</loc></url>{% endfor %}
 </urlset>
