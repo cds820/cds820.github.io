@@ -131,7 +131,7 @@
 
 /* Shared IDC navigation and ad loader for legacy static pages. */
 (function(){
-  var menu=document.querySelector(".header-section .menu");
+  var menu=document.querySelector(".header-section .header-wrapper > ul.menu");
   if(menu){
     menu.innerHTML='<li><a href="/">首页</a></li>'+
       '<li><a href="/providers/">IDC 服务商</a><ul class="submenu"><li><a href="/providers/">全部服务商</a></li><li><a href="/advertise/">品牌收录与广告合作</a></li></ul></li>'+
