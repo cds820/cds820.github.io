@@ -1,0 +1,16 @@
+---
+layout: base
+---
+<article class="article-shell container">
+  <nav class="breadcrumbs" aria-label="面包屑"><a href="{{ '/' | relative_url }}">首页</a><span>/</span><a href="{{ '/blog/' | relative_url }}">Blog</a><span>/</span><span>{{ page.title | escape }}</span></nav>
+  <header class="article-header">
+    {% if page.category %}<span class="eyebrow">{{ page.category | escape }}</span>{% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="article-deck">{{ page.description | escape }}</p>{% endif %}
+    <div class="article-meta">{% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">发布：{{ page.date | date: '%Y-%m-%d' }}</time>{% endif %}{% if page.last_modified_at %}<time datetime="{{ page.last_modified_at | date_to_xmlschema }}">更新：{{ page.last_modified_at | date: '%Y-%m-%d' }}</time>{% endif %}</div>
+  </header>
+  <div class="article-layout">
+    <div class="prose">{{ content }}</div>
+    <aside class="article-aside"><div class="aside-card"><strong>选购提示</strong><p>价格、库存、机房位置与网络线路可能随时变化。下单前请以服务商官网的最新信息为准。</p><a href="{{ '/providers/' | relative_url }}">浏览 IDC 品牌索引 →</a></div><div class="aside-card"><strong>继续阅读</strong><a href="{{ '/hongkong-server-list.html' | relative_url }}">香港 VPS 推荐汇总</a><a href="{{ '/us/' | relative_url }}">美国 VPS 推荐</a><a href="{{ '/jp/' | relative_url }}">日本 VPS 推荐</a></div></aside>
+  </div>
+</article>

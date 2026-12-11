@@ -1,0 +1,14 @@
+---
+layout: base
+---
+<article class="container provider-shell">
+  <nav class="breadcrumbs" aria-label="面包屑"><a href="{{ '/' | relative_url }}">首页</a><span>/</span><a href="{{ '/providers/' | relative_url }}">IDC 品牌</a><span>/</span><span>{{ page.title | escape }}</span></nav>
+  <header class="provider-hero">
+    <span class="eyebrow">IDC PROVIDER REVIEW</span>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}
+    {% if page.affiliate_url %}<a class="button button-primary" href="{{ page.affiliate_url }}" target="_blank" rel="sponsored nofollow noopener">访问服务商官网 <span aria-hidden="true">↗</span></a>{% endif %}
+    <p class="disclosure-note">说明：本文可能包含联盟链接；若通过链接购买，本站可能获得佣金，通常不会增加你的购买成本。</p>
+  </header>
+  <div class="provider-content prose">{{ content }}</div>
+</article>

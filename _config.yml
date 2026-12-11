@@ -1,1 +1,13 @@
-theme: jekyll-theme-architect
+title: 香港VPS推荐
+description: 香港、美国、日本 VPS 与云服务器推荐，持续整理 IDC 主机商评测、线路分析、价格对比和建站教程。
+url: https://cds820.github.io
+baseurl: ""
+lang: zh-CN
+markdown: kramdown
+timezone: Asia/Shanghai
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - node_modules
+  - vendor
