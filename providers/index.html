@@ -4,7 +4,65 @@ title: IDC 服务商大全｜VPS、云服务器、独立服务器品牌目录
 description: 全球 IDC 服务商目录，按产品类型和机房地区查找 VPS、云服务器、独立服务器、虚拟主机品牌，查看品牌资料、线路、套餐、价格和优惠信息。
 ---
 <section class="page-hero"><div class="container"><span class="eyebrow">INDEPENDENT IDC DIRECTORY</span><h1>IDC 服务商大全</h1><p>独立站长整理的 IDC 品牌导航。这里汇总本站历史收录和持续补充的服务商；进入品牌页可查看产品类型、机房地区、线路、配置、价格、优惠码与购买入口。</p></div></section>
-<section class="section"><div class="container"><div class="directory-tools"><label for="provider-search">搜索品牌、线路或地区</label><input id="provider-search" type="search" placeholder="例如：搬瓦工、Vultr、香港、CN2…" autocomplete="off"><div class="directory-filters"><button class="filter-chip is-active" data-filter="all">全部品牌</button><button class="filter-chip" data-filter="VPS">VPS</button><button class="filter-chip" data-filter="Cloud">云服务器</button><button class="filter-chip" data-filter="Dedicated">独立服务器</button><button class="filter-chip" data-filter="Hosting">虚拟主机</button></div><div class="directory-filters region-filters"><button class="filter-chip" data-region="all">全部地区</button><button class="filter-chip" data-region="香港">香港</button><button class="filter-chip" data-region="美国">美国</button><button class="filter-chip" data-region="日本">日本</button><button class="filter-chip" data-region="欧洲">欧洲</button><button class="filter-chip" data-region="亚洲">亚洲</button></div><p class="directory-count">当前收录 <strong>{{ site.providers | size }}</strong> 家 IDC 服务商</p></div>
+<section class="section"><div class="container"><div class="directory-tools"><label for="provider-search">搜索品牌、线路或地区</label><input id="provider-search" type="search" placeholder="例如：搬瓦工、Vultr、香港、CN2…" autocomplete="off"><div class="directory-filters"><button class="filter-chip is-active" data-filter="all">全部品牌</button><button class="filter-chip" data-filter="VPS">VPS</button><button class="filter-chip" data-filter="Cloud">云服务器</button><button class="filter-chip" data-filter="Dedicated">独立服务器</button><button class="filter-chip" data-filter="Hosting">虚拟主机</button></div><div class="directory-filters region-filters"><button class="filter-chip" data-region="all">全部地区</button><button class="filter-chip" data-region="香港">香港</button><button class="filter-chip" data-region="美国">美国</button><button class="filter-chip" data-region="日本">日本</button><button class="filter-chip" data-region="欧洲">欧洲</button><button class="filter-chip" data-region="亚洲">亚洲</button></div><p class="directory-count" id="directory-count">当前收录 <strong>{{ site.providers | size }}</strong> 家 IDC 服务商 · 每页最多展示 100 家</p></div>
 <div class="provider-directory" id="provider-directory">{% assign sorted_providers = site.providers | sort: "name" %}{% for provider in sorted_providers %}<article class="directory-card" data-category="{{ provider.category | default: 'Other' | escape }}" data-regions="{{ provider.regions | join: '|' | escape }}" data-search="{{ provider.name | downcase | escape }} {{ provider.description | downcase | escape }} {{ provider.regions | join: ' ' | downcase | escape }} {{ provider.products | join: ' ' | downcase | escape }} {{ provider.tags | join: ' ' | downcase | escape }}"><div class="directory-card-top"><span class="provider-logo">{{ provider.name | slice: 0, 2 | upcase }}</span><span class="tag">{{ provider.category | escape }}</span></div><h2><a href="{{ provider.url | relative_url }}">{{ provider.name | escape }}</a></h2><p>{{ provider.description | escape }}</p><div class="provider-card-meta">{% for region in provider.regions %}<span>{{ region | escape }}</span>{% endfor %}</div><div class="card-actions"><a class="text-link" href="{{ provider.url | relative_url }}">查看完整品牌资料 →</a>{% if provider.official_url and provider.official_url != "" %}<a class="text-link" href="{{ provider.official_url }}" target="_blank" rel="nofollow noopener">官网 ↗</a>{% endif %}</div></article>{% endfor %}</div><p class="empty-directory" id="empty-directory" hidden>没有找到匹配的服务商。请更换关键词或分类。</p>
 <div class="directory-submit"><h2>品牌资料持续更新</h2><p>旧站历史记录会逐步补全当前官网、线路测试、套餐参数、价格和优惠信息。未核实的项目会明确标记，不将历史价格当作现价。</p></div></div></section>
-<script>document.addEventListener("DOMContentLoaded",function(){const input=document.getElementById("provider-search"),cards=[...document.querySelectorAll("#provider-directory .directory-card")],types=[...document.querySelectorAll("[data-filter]")],regions=[...document.querySelectorAll("[data-region]")],empty=document.getElementById("empty-directory");let type="all",region=new URLSearchParams(location.search).get("region")||"all";function update(){const q=(input.value||"").trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(type==="all"||(c.dataset.category||"").toLowerCase().includes(type.toLowerCase()))&&(region==="all"||(c.dataset.regions||"").includes(region))&&(c.dataset.search||"").includes(q);c.hidden=!ok;if(ok)n++;});types.forEach(b=>b.classList.toggle("is-active",b.dataset.filter===type));regions.forEach(b=>b.classList.toggle("is-active",b.dataset.region===region));empty.hidden=n>0;}input.addEventListener("input",update);types.forEach(b=>b.addEventListener("click",()=>{type=b.dataset.filter;update();}));regions.forEach(b=>b.addEventListener("click",()=>{region=b.dataset.region;update();}));update();});</script>
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+  const input=document.getElementById("provider-search");
+  const cards=[...document.querySelectorAll("#provider-directory .directory-card")];
+  const types=[...document.querySelectorAll("[data-filter]")];
+  const regions=[...document.querySelectorAll("[data-region]")];
+  const empty=document.getElementById("empty-directory");
+  const count=document.getElementById("directory-count");
+  const perPage=100;
+  let type="all";
+  let region=new URLSearchParams(location.search).get("region")||"all";
+  let currentPage=Math.max(1,parseInt(new URLSearchParams(location.search).get("page")||"1",10)||1);
+  const pager=document.createElement("nav");
+  pager.className="directory-pagination";
+  pager.setAttribute("aria-label","服务商目录分页");
+  document.getElementById("provider-directory").after(pager);
+  function pageUrl(page){
+    const params=new URLSearchParams(location.search);
+    if(page<=1) params.delete("page"); else params.set("page",String(page));
+    const query=params.toString();
+    return location.pathname+(query?"?"+query:"");
+  }
+  function render(){
+    const q=(input.value||"").trim().toLowerCase();
+    const filtered=cards.filter(c=>
+      (type==="all"||(c.dataset.category||"").toLowerCase().includes(type.toLowerCase())) &&
+      (region==="all"||(c.dataset.regions||"").includes(region)) &&
+      (c.dataset.search||"").includes(q)
+    );
+    const pageCount=Math.max(1,Math.ceil(filtered.length/perPage));
+    if(currentPage>pageCount) currentPage=1;
+    const first=(currentPage-1)*perPage;
+    const visible=new Set(filtered.slice(first,first+perPage));
+    cards.forEach(c=>{c.hidden=!visible.has(c);});
+    empty.hidden=filtered.length>0;
+    count.innerHTML="筛选后 <strong>"+filtered.length+"</strong> 家服务商 · 每页最多 "+perPage+" 家 · 第 "+currentPage+" / "+pageCount+" 页";
+    types.forEach(b=>b.classList.toggle("is-active",b.dataset.filter===type));
+    regions.forEach(b=>b.classList.toggle("is-active",b.dataset.region===region));
+    pager.innerHTML="";
+    if(pageCount>1){
+      const add=(label,page,disabled,active)=>{
+        const a=document.createElement("a");
+        a.textContent=label;
+        a.href=disabled?"#":pageUrl(page);
+        if(disabled){a.setAttribute("aria-disabled","true");a.tabIndex=-1;}
+        if(active)a.setAttribute("aria-current","page");
+        pager.appendChild(a);
+      };
+      add("上一页",currentPage-1,currentPage===1,false);
+      for(let p=1;p<=pageCount;p++) add(String(p),p,false,p===currentPage);
+      add("下一页",currentPage+1,currentPage===pageCount,false);
+    }
+  }
+  input.addEventListener("input",()=>{currentPage=1;render();});
+  types.forEach(b=>b.addEventListener("click",()=>{type=b.dataset.filter;currentPage=1;render();}));
+  regions.forEach(b=>b.addEventListener("click",()=>{region=b.dataset.region;currentPage=1;render();}));
+  render();
+});
+</script>
