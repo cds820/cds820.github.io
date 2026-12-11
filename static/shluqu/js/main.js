@@ -129,22 +129,24 @@
 /* Shared IDC ad loader for the legacy theme. */
 (function(){var l=document.createElement("link");l.rel="stylesheet";l.href="/assets/css/ad-manager.css";document.head.appendChild(l);var s=document.createElement("script");s.src="/assets/js/ad-manager.js";s.defer=true;document.body.appendChild(s);})();
 
-/* Unified IDC site shell for legacy editorial pages. */
+/* Unified IDC site shell: use the exact shared navigation and footer system on legacy pages. */
 (function(){
-  var css=document.createElement("link");
-  css.rel="stylesheet";
-  css.href="/assets/css/site.css";
-  document.head.appendChild(css);
-  var blogCss=document.createElement("link");
-  blogCss.rel="stylesheet";
-  blogCss.href="/assets/css/blog.css";
-  document.head.appendChild(blogCss);
+  function addStylesheet(href){
+    if(!document.querySelector('link[rel="stylesheet"][href="'+href+'"]')){
+      var link=document.createElement("link");link.rel="stylesheet";link.href=href;document.head.appendChild(link);
+    }
+  }
+  addStylesheet("/assets/css/site.css");
+  addStylesheet("/assets/css/blog.css");
+  addStylesheet("/assets/css/legacy-unify.css");
 
-  var header=document.querySelector("header.header-section");
-  if(header){
-    var shell=document.createElement("header");
-    shell.className="site-header";
-    shell.innerHTML='<div class="container header-inner">'+
+  var oldHeader=document.querySelector("header.header-section");
+  var oldFooter=document.querySelector("footer.footer-section");
+  var newHeader=null;
+  if(oldHeader){
+    newHeader=document.createElement("div");
+    newHeader.innerHTML='<a class="skip-link" href="#legacy-main">跳到主要内容</a>'+
+      '<header class="site-header"><div class="container header-inner">'+
       '<a class="brand" href="/" aria-label="IDC 站长联盟推荐首页"><span class="brand-mark">IDC</span><span class="brand-copy"><strong>IDC 站长推荐</strong><small>VPS · CLOUD · HOSTING DEALS</small></span></a>'+
       '<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span></span><span></span><span></span><b class="sr-only">打开导航菜单</b></button>'+
       '<nav class="primary-nav" id="primary-nav" aria-label="主导航">'+
@@ -152,11 +154,13 @@
       '<details class="nav-dropdown"><summary>产品分类</summary><div class="dropdown-panel"><a href="/products/#vps">VPS 主机</a><a href="/products/#cloud">云服务器</a><a href="/products/#dedicated">独立服务器</a><a href="/products/#hosting">虚拟主机</a><a href="/products/#colocation">机柜托管</a></div></details>'+
       '<details class="nav-dropdown"><summary>地区导航</summary><div class="dropdown-panel"><a href="/hongkong-server-list.html">香港</a><a href="/us/">美国</a><a href="/jp/">日本</a><a href="/china-cloud-server.html">中国大陆</a></div></details>'+
       '<a href="/blog/">Blog</a><a href="/guides/">专题资料库</a><a href="/advertise/">联盟合作</a><a class="nav-cta" href="/providers/">查找 IDC 服务商 ↗</a>'+
-      '</nav></div>';
-    header.parentNode.replaceChild(shell,header);
+      '</nav></div></header>';
+    var headerNode=newHeader.firstChild.nextSibling;
+    oldHeader.parentNode.replaceChild(headerNode,oldHeader);
+    var skip=newHeader.firstChild;
+    document.body.insertBefore(skip,document.body.firstChild);
   }
 
-  var oldFooter=document.querySelector("footer.footer-section");
   if(oldFooter){
     var footer=document.createElement("footer");
     footer.className="site-footer";
@@ -169,10 +173,23 @@
     oldFooter.parentNode.replaceChild(footer,oldFooter);
   }
 
-  var legacyOverlay=document.querySelector(".overlay");
-  if(legacyOverlay) legacyOverlay.remove();
-  var oldScroll=document.querySelector(".scrollToTop");
-  if(oldScroll) oldScroll.remove();
+  var overlay=document.querySelector(".overlay");if(overlay)overlay.remove();
+  var scrollTop=document.querySelector(".scrollToTop");if(scrollTop)scrollTop.remove();
+
+  /* Give every legacy article a common content canvas while preserving its original markup and links. */
+  var header=document.querySelector(".site-header");
+  var footerNow=document.querySelector(".site-footer");
+  if(header && footerNow && !document.querySelector(".legacy-content")){
+    var main=document.createElement("main");main.id="legacy-main";main.className="legacy-content";
+    var node=header.nextSibling;
+    while(node && node!==footerNow){
+      var next=node.nextSibling;
+      if(node.nodeType===1 && node.tagName==="SCRIPT"){node=next;continue;}
+      main.appendChild(node);
+      node=next;
+    }
+    header.parentNode.insertBefore(main,footerNow);
+  }
 
   var toggle=document.querySelector("[data-menu-toggle]");
   var nav=document.getElementById("primary-nav");
