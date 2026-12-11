@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "全站广告位统一配置。修改 image、href、alt、enabled 即可更新广告。",
+  "description": "广告位预留配置：当前全站关闭展示。未来合作 IDC 可在本文件中设置 enabled:true 并填写图片与链接。",
   "top": [
     {
       "id": "top-01",
@@ -10,7 +10,7 @@
       "image": "/assets/ads/top-placeholder.svg",
       "href": "",
       "alt": "IDC 顶部横幅广告位 1（1200×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "top-02",
@@ -20,7 +20,7 @@
       "image": "/assets/ads/top-placeholder.svg",
       "href": "",
       "alt": "IDC 顶部横幅广告位 2（1200×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "top-03",
@@ -30,7 +30,7 @@
       "image": "/assets/ads/top-placeholder.svg",
       "href": "",
       "alt": "IDC 顶部横幅广告位 3（1200×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "top-04",
@@ -40,7 +40,7 @@
       "image": "/assets/ads/top-placeholder.svg",
       "href": "",
       "alt": "IDC 顶部横幅广告位 4（1200×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "top-05",
@@ -50,7 +50,7 @@
       "image": "/assets/ads/top-placeholder.svg",
       "href": "",
       "alt": "IDC 顶部横幅广告位 5（1200×100）",
-      "enabled": true
+      "enabled": false
     }
   ],
   "sidebar": [
@@ -62,7 +62,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 1（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-02",
@@ -72,7 +72,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 2（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-03",
@@ -82,7 +82,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 3（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-04",
@@ -92,7 +92,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 4（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-05",
@@ -102,7 +102,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 5（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-06",
@@ -112,7 +112,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 6（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-07",
@@ -122,7 +122,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 7（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-08",
@@ -132,7 +132,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 8（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-09",
@@ -142,7 +142,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 9（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-10",
@@ -152,7 +152,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 10（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-11",
@@ -162,7 +162,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 11（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-12",
@@ -172,7 +172,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 12（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-13",
@@ -182,7 +182,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 13（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-14",
@@ -192,7 +192,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 14（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-15",
@@ -202,7 +202,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 15（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-16",
@@ -212,7 +212,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 16（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-17",
@@ -222,7 +222,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 17（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-18",
@@ -232,7 +232,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 18（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-19",
@@ -242,7 +242,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 19（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-20",
@@ -252,7 +252,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 20（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-21",
@@ -262,7 +262,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 21（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-22",
@@ -272,7 +272,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 22（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-23",
@@ -282,7 +282,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 23（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-24",
@@ -292,7 +292,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 24（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-25",
@@ -302,7 +302,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 25（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-26",
@@ -312,7 +312,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 26（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-27",
@@ -322,7 +322,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 27（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-28",
@@ -332,7 +332,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 28（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-29",
@@ -342,7 +342,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 29（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-30",
@@ -352,7 +352,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 30（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-31",
@@ -362,7 +362,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 31（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-32",
@@ -372,7 +372,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 32（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-33",
@@ -382,7 +382,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 33（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-34",
@@ -392,7 +392,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 34（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-35",
@@ -402,7 +402,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 35（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-36",
@@ -412,7 +412,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 36（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-37",
@@ -422,7 +422,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 37（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-38",
@@ -432,7 +432,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 38（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-39",
@@ -442,7 +442,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 39（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-40",
@@ -452,7 +452,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 40（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-41",
@@ -462,7 +462,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 41（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-42",
@@ -472,7 +472,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 42（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-43",
@@ -482,7 +482,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 43（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-44",
@@ -492,7 +492,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 44（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-45",
@@ -502,7 +502,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 45（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-46",
@@ -512,7 +512,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 46（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-47",
@@ -522,7 +522,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 47（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-48",
@@ -532,7 +532,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 48（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-49",
@@ -542,7 +542,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 49（250×100）",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "side-50",
@@ -552,7 +552,7 @@
       "image": "/assets/ads/side-placeholder.svg",
       "href": "",
       "alt": "IDC 内页右侧广告位 50（250×100）",
-      "enabled": true
+      "enabled": false
     }
   ]
 }
