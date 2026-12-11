@@ -6,9 +6,11 @@ description: 按 VPS、云服务器、独立服务器、虚拟主机和机房地
 <section class="page-hero"><div class="container"><span class="eyebrow">HOSTING PRODUCTS & CATEGORIES</span><h1>IDC 产品分类与品牌导航</h1><p>本页按产品类型整理 IDC 品牌，而不是空置的套餐清单。选择分类后可浏览对应服务商，并进入品牌详情页查看产品规格、线路、价格和优惠信息。</p></div></section>
 <section class="section"><div class="container"><div class="grid-3">
 {% assign all = site.providers | sort: "name" %}
-{% for cat in site.data.product_categories %}
-<a class="info-card category-card" href="#{{ cat.id }}"><span class="card-icon">{{ cat.short }}</span><h2>{{ cat.name }}</h2><p>{{ cat.description }}</p><span class="text-link">浏览该分类 ↓</span></a>
-{% endfor %}
+<a class="info-card category-card" href="#vps"><span class="card-icon">VPS</span><h2>VPS 主机</h2><p>海外 VPS、香港/美国/日本 VPS 及优化线路方案。</p><span class="text-link">浏览品牌 ↓</span></a>
+<a class="info-card category-card" href="#cloud"><span class="card-icon">☁</span><h2>云服务器</h2><p>弹性云主机、云计算实例与多地区节点。</p><span class="text-link">浏览品牌 ↓</span></a>
+<a class="info-card category-card" href="#dedicated"><span class="card-icon">DS</span><h2>独立服务器</h2><p>物理服务器、裸金属和专用硬件。</p><span class="text-link">浏览品牌 ↓</span></a>
+<a class="info-card category-card" href="#hosting"><span class="card-icon">WEB</span><h2>虚拟主机</h2><p>共享主机、WordPress 托管与建站。</p><span class="text-link">浏览品牌 ↓</span></a>
+<a class="info-card category-card" href="#colocation"><span class="card-icon">DC</span><h2>机房托管</h2><p>数据中心、机柜与网络资源。</p><span class="text-link">浏览品牌 ↓</span></a>
 </div></div></section>
 {% assign categories = "VPS,Cloud,Dedicated,Hosting,Colocation" | split: "," %}
 {% for cat in categories %}
