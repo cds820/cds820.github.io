@@ -16,3 +16,5 @@
 <meta property="og:url" content="{{ page.canonical_url | default: page.url | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ site.url | append: site.baseurl | jsonify }},"inLanguage":"zh-CN","description":{{ site.description | jsonify }}}</script>
+
+<link rel="stylesheet" href="{{ '/assets/css/blog.css' | relative_url }}">
