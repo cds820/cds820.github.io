@@ -1,0 +1,6 @@
+---
+layout: base
+---
+<article class="container provider-shell product-shell"><nav class="breadcrumbs" aria-label="面包屑"><a href="{{ '/' | relative_url }}">首页</a><span>/</span><a href="{{ '/products/' | relative_url }}">IDC 产品</a><span>/</span><span>{{ page.title | escape }}</span></nav>
+<header class="provider-hero"><span class="eyebrow">IDC PRODUCT PROFILE</span><h1>{{ page.title | escape }}</h1>{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}<div class="provider-tags">{% if page.category %}<span class="tag">{{ page.category | escape }}</span>{% endif %}{% if page.region %}<span class="tag tag-muted">{{ page.region | escape }}</span>{% endif %}{% if page.provider %}<span class="tag tag-muted">{{ page.provider | escape }}</span>{% endif %}</div>{% if page.affiliate_url %}<a class="button button-primary" href="{{ page.affiliate_url }}" target="_blank" rel="sponsored nofollow noopener">查看产品与当前价格 ↗</a>{% endif %}<p class="disclosure-note">商业披露：本页可能包含联盟推广链接。价格、库存、配置和条款以服务商官网实时信息为准。</p></header>
+{% if page.specs %}<section class="product-specs"><h2>产品规格</h2><dl>{% for item in page.specs %}<div><dt>{{ item.name | escape }}</dt><dd>{{ item.value | escape }}</dd></div>{% endfor %}</dl></section>{% endif %}<div class="provider-content prose">{{ content }}</div></article>

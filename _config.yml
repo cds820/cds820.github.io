@@ -9,6 +9,9 @@ collections:
   providers:
     output: true
     permalink: /providers/:name/
+  products:
+    output: true
+    permalink: /products/:name/
 defaults:
   - scope:
       path: ""
@@ -16,8 +19,20 @@ defaults:
     values:
       layout: provider
       sitemap: true
+  - scope:
+      path: ""
+      type: products
+    values:
+      layout: product
+      sitemap: true
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 exclude:
   - README.md
   - PROVIDER_TEMPLATE.md
+  - PRODUCT_TEMPLATE.md
   - node_modules
   - vendor

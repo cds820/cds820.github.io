@@ -128,3 +128,6 @@
 
 /* Shared IDC ad loader for the legacy theme. */
 (function(){var l=document.createElement("link");l.rel="stylesheet";l.href="/assets/css/ad-manager.css";document.head.appendChild(l);var s=document.createElement("script");s.src="/assets/js/ad-manager.js";s.defer=true;document.body.appendChild(s);})();
+
+/* Shared IDC ad loader for legacy static pages. */
+(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="/assets/css/ad-manager.css";document.head.appendChild(l);var s=document.createElement("script");s.src="/assets/js/ad-manager.js";s.defer=true;document.body.appendChild(s);})();
