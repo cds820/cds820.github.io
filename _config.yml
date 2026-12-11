@@ -34,5 +34,6 @@ exclude:
   - README.md
   - PROVIDER_TEMPLATE.md
   - PRODUCT_TEMPLATE.md
+  - BLOG_CONTENT_PLAN.md
   - node_modules
   - vendor
