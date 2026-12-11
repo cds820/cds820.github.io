@@ -1,13 +1,23 @@
-title: 香港VPS推荐
-description: 香港、美国、日本 VPS 与云服务器推荐，持续整理 IDC 主机商评测、线路分析、价格对比和建站教程。
+title: 全球 IDC 服务商导航
+description: 全球 IDC 服务商与云计算品牌导航平台，收录 VPS、云服务器、独立服务器、虚拟主机与机房托管服务，提供品牌资料、地区分类、产品对比、优惠信息和站长联盟合作资源。
 url: https://cds820.github.io
 baseurl: ""
 lang: zh-CN
 markdown: kramdown
 timezone: Asia/Shanghai
-plugins:
-  - jekyll-seo-tag
+collections:
+  providers:
+    output: true
+    permalink: /providers/:name/
+defaults:
+  - scope:
+      path: ""
+      type: providers
+    values:
+      layout: provider
+      sitemap: true
 exclude:
   - README.md
+  - PROVIDER_TEMPLATE.md
   - node_modules
   - vendor

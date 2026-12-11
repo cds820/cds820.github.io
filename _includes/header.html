@@ -1,28 +1,10 @@
 <a class="skip-link" href="#main-content">跳到主要内容</a>
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="香港VPS推荐首页">
-      <span class="brand-mark">H</span>
-      <span class="brand-copy"><strong>香港VPS推荐</strong><small>HOSTING &amp; CLOUD GUIDE</small></span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
-      <span></span><span></span><span></span><b class="sr-only">打开导航菜单</b>
-    </button>
-    <nav class="primary-nav" id="primary-nav" aria-label="主导航">
-      <a href="{{ '/' | relative_url }}">首页</a>
-      <details class="nav-dropdown">
-        <summary>地区推荐</summary>
-        <div class="dropdown-panel">
-          <a href="{{ '/hongkong-server-list.html' | relative_url }}">香港 VPS 与服务器</a>
-          <a href="{{ '/us/' | relative_url }}">美国 VPS 推荐</a>
-          <a href="{{ '/jp/' | relative_url }}">日本 VPS 推荐</a>
-          <a href="{{ '/china-cloud-server.html' | relative_url }}">中国云服务器</a>
-        </div>
-      </details>
-      <a href="{{ '/providers/' | relative_url }}">IDC 品牌</a>
-      <a href="{{ '/blog/' | relative_url }}">Blog / 指南</a>
-      <a href="{{ '/about/' | relative_url }}">关于本站</a>
-      <a class="nav-cta" href="{{ '/hongkong-server-list.html' | relative_url }}">查看主机推荐 <span aria-hidden="true">↗</span></a>
-    </nav>
-  </div>
-</header>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="{{ '/' | relative_url }}" aria-label="全球 IDC 服务商导航首页"><span class="brand-mark">IDC</span><span class="brand-copy"><strong>全球 IDC 导航</strong><small>HOSTING · CLOUD · DATA CENTER</small></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span></span><span></span><span></span><b class="sr-only">打开导航菜单</b></button>
+<nav class="primary-nav" id="primary-nav" aria-label="主导航">
+<a href="{{ '/' | relative_url }}">首页</a><a href="{{ '/providers/' | relative_url }}">IDC 服务商</a>
+<details class="nav-dropdown"><summary>产品分类</summary><div class="dropdown-panel"><a href="{{ '/providers/?category=VPS' | relative_url }}">VPS 主机</a><a href="{{ '/providers/?category=Cloud' | relative_url }}">云服务器</a><a href="{{ '/providers/?category=Dedicated' | relative_url }}">独立服务器</a><a href="{{ '/providers/?category=Hosting' | relative_url }}">虚拟主机</a><a href="{{ '/providers/?category=Colocation' | relative_url }}">机柜托管</a></div></details>
+<details class="nav-dropdown"><summary>地区导航</summary><div class="dropdown-panel"><a href="{{ '/hongkong-server-list.html' | relative_url }}">香港</a><a href="{{ '/us/' | relative_url }}">美国</a><a href="{{ '/jp/' | relative_url }}">日本</a><a href="{{ '/china-cloud-server.html' | relative_url }}">中国大陆</a></div></details>
+<a href="{{ '/blog/' | relative_url }}">Blog</a><a href="{{ '/advertise/' | relative_url }}">广告合作</a><a class="nav-cta" href="{{ '/providers/' | relative_url }}">查找 IDC 服务商 ↗</a>
+</nav></div></header>
