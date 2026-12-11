@@ -1,0 +1,205 @@
+- id: vps
+  name: VPS 主机
+  en: VPS Hosting
+  description: 香港、美国、日本及全球 VPS 主机选购、用途、性能、价格与服务商对比。
+  intro: 从虚拟化类型、CPU 与内存配额、磁盘性能、网络带宽、月流量、IP 质量和续费价格几个维度理解 VPS。按目标用户所在地区与实际业务需求选节点，不只看首月低价。
+  keywords: [VPS 主机, 香港 VPS, 美国 VPS, 日本 VPS, 便宜 VPS, VPS 推荐]
+  articles:
+    - title: 香港 VPS 有哪些用途？从应用场景到选购要点
+      url: /hongkong-server-application-classification.html
+      description: 了解香港 VPS 的常见用途、适用人群和购买前需要比较的资源指标。
+    - title: 日本 VPS 服务商与选购方向
+      url: /jp/japan-vps.html
+      description: 从亚洲访问需求出发，了解日本 VPS 节点和品牌选择。
+    - title: 美国 VPS 选购与价格比较
+      url: /us/cheap-usa-vps.html
+      description: 对比美国 VPS 的产品类型、节点与购买周期。
+    - title: 香港 VPS 服务商与产品汇总
+      url: /hongkong-server-list.html
+      description: 通过地区专题快速浏览香港 VPS 相关内容。
+    - title: 国内与海外 VPS 选择
+      url: /domestic-vps.html
+      description: 了解不同区域 VPS 的网络和使用差异。
+- id: cloud-server
+  name: 云服务器
+  en: Cloud Servers
+  description: 国内云服务器、海外云主机、轻量应用服务器、云平台与对象存储指南。
+  intro: 云服务器选购需要同时考虑实例规格、地域与可用区、系统盘和数据盘、带宽计费、流量费用、快照备份以及续费价格。企业采购还应评估服务等级、合规要求和迁移成本。
+  keywords: [云服务器, 香港云服务器, 国内云服务器, 海外云服务器, 云主机]
+  articles:
+    - title: 国内云服务器品牌与产品比较
+      url: /china-cloud-server.html
+      description: 了解阿里云、腾讯云、华为云等国内云服务商的产品方向。
+    - title: 阿里云国际站相关资料
+      url: /International-alibaba-cloud-price.html
+      description: 国内站与国际站的产品、账号和计费差异。
+    - title: 云服务器与虚拟主机如何选择
+      url: /cheap-hk-cloud-server-vps.html
+      description: 根据运维能力、资源隔离和网站需求选择托管方案。
+    - title: 香港云服务器价格与稳定性考量
+      url: /cheap-hk-cloud-server-stability.html
+      description: 选购香港云服务器时需要核对的关键项目。
+    - title: 云存储与网盘平台介绍
+      url: /best-cloud-storage.html
+      description: 了解对象存储和云文件存储的常见用途。
+- id: dedicated-server
+  name: 独立服务器
+  en: Dedicated Servers
+  description: 香港物理服务器、独立服务器租用、硬件规格、带宽与机房托管知识。
+  intro: 独立服务器适合需要完整物理资源、特定硬件或较高资源可控性的业务。比较时重点看处理器代际、内存类型、磁盘 RAID、带宽承诺、流量计费、IP 数量、远程管理和故障响应。
+  keywords: [独立服务器, 香港物理服务器, 服务器租用, 裸金属服务器]
+  articles:
+    - title: 香港物理服务器与服务商汇总
+      url: /hongkong-physical-server.html
+      description: 浏览旧站收录的香港物理服务器品牌与历史资料。
+    - title: 9 家香港物理服务器品牌资料
+      url: /Physical-server.html
+      description: 通过服务商列表了解香港独立服务器的选购方向。
+    - title: 香港独立服务器与托管选择
+      url: /hongkong-server-dedicated-single-hosting.html
+      description: 理解独立服务器与托管服务的区别。
+    - title: 香港服务器租用价格与用途
+      url: /hongkong-server-rubhs.html
+      description: 从业务用途、预算和硬件配置判断服务器方案。
+    - title: 大硬盘香港服务器选购
+      url: /reliable-large-hard-disk-in-hong-kong.html
+      description: 关注存储容量、磁盘类型和数据可靠性。
+- id: provider-reviews
+  name: IDC 品牌与服务商
+  en: Provider Reviews
+  description: VPS、云服务器、主机商品牌档案、服务商对比、产品实测与购买体验。
+  intro: 品牌文章应区分官方公开信息、本站实测结果和历史资料。每篇尽量提供产品系列、机房、线路、套餐配置、价格更新时间、优惠条件、退款规则与适用人群，避免只罗列品牌宣传语。
+  keywords: [IDC 服务商, VPS 服务商, 主机商推荐, 云服务器品牌, IDC 品牌评测]
+  articles:
+    - title: 搬瓦工 VPS 产品、优惠码与购买信息
+      url: /bandwagonhost.html
+      description: 查看搬瓦工品牌资料、产品系列和历史优惠信息。
+    - title: 为什么用户会考虑搬瓦工？
+      url: /bandwagonhost-why.html
+      description: 从线路、产品和价格维度了解品牌选择因素。
+    - title: 香港服务器服务商与产品选择
+      url: /hongkong-server-list.html
+      description: 按地区浏览香港服务器相关服务商内容。
+    - title: 国内云服务商品牌比较
+      url: /china-cloud-server.html
+      description: 了解主流云平台的产品范围与适用场景。
+    - title: 日本 VPS 服务商汇总
+      url: /jp/japan-vps.html
+      description: 浏览日本节点相关品牌和产品方向。
+- id: datacenter-regions
+  name: 机房地区指南
+  en: Data Center Locations
+  description: 香港、日本、美国及亚洲、欧洲等地区机房选择、延迟、覆盖范围与适用业务。
+  intro: 机房地区不是简单的地理标签。选择节点时要结合目标访客位置、运营商互联、跨境链路、当地法规、数据驻留要求和服务商实际可售库存。地区专题会把这些因素与产品类型联系起来。
+  keywords: [香港机房, 日本机房, 美国机房, 海外服务器, 亚洲服务器]
+  articles:
+    - title: 香港服务器租用与用途
+      url: /hongkong-server-rubhs.html
+      description: 按业务场景理解香港机房的优势和限制。
+    - title: 日本 VPS 节点与服务商
+      url: /jp/japan-vps.html
+      description: 日本节点适用场景与亚洲访问需求。
+    - title: 美国 VPS 选购
+      url: /us/cheap-usa-vps.html
+      description: 美国节点的产品和价格比较。
+    - title: 香港 VPS 与美国 VPS 的差异
+      url: /us/usvps-and-hkvps.html
+      description: 从用户分布和网络条件比较不同地区。
+    - title: 香港服务器列表与专题
+      url: /hongkong-server-list.html
+      description: 香港地区相关内容导航。
+- id: network-routing
+  name: 网络线路与带宽
+  en: Network & Routing
+  description: CN2、CN2 GIA、BGP、国际带宽、延迟、丢包、路由与网络测试方法。
+  intro: 线路名称不能代替真实测试。文章应说明测试地点、运营商、测试时间、去程与回程、延迟、丢包、带宽峰值和流量限制，并区分官方线路描述与独立测试结论。
+  keywords: [CN2 GIA, BGP 线路, 香港大带宽, 服务器线路, 网络延迟, 丢包测试]
+  articles:
+    - title: 香港大带宽 VPS 与带宽规格
+      url: /large-bandwidth.html
+      description: 理解带宽峰值、流量额度和实际吞吐之间的区别。
+    - title: 香港 1Gbps 大带宽服务器
+      url: /large-bandwidth-1gb.html
+      description: 大带宽产品购买前的资源核对事项。
+    - title: 香港 CN2 GIA 服务器资料
+      url: /server-hongkong-gia.html
+      description: 了解线路名称、路由测试与选购时的核对重点。
+    - title: 香港 IPLC 专线基础知识
+      url: /hongkong-server-iplc.html
+      description: 认识专线产品的技术概念和服务边界。
+    - title: 香港 IPLC 相关线路与节点
+      url: /recommended_airports_for_iplc_lines.html
+      description: 线路专题资料与相关资源。
+- id: server-performance
+  name: 配置、性能与测试
+  en: Server Specs & Benchmarks
+  description: CPU、内存、SSD、NVMe、磁盘 I/O、虚拟化、带宽与服务器性能测试。
+  intro: 服务器配置表上的核心数、内存容量和端口带宽并不能完整代表实际体验。评估性能时要记录测试工具与版本、测试时间、虚拟化环境、磁盘读写、网络路径和持续负载表现。
+  keywords: [VPS 性能测试, 服务器配置, NVMe, 磁盘 I/O, CPU 跑分, 服务器测速]
+  articles:
+    - title: 大硬盘香港服务器如何选择
+      url: /reliable-large-hard-disk-in-hong-kong.html
+      description: 对比存储容量、磁盘介质和可靠性。
+    - title: 香港服务器带宽与性能选择
+      url: /hongkong-High-bandwidth-server.html
+      description: 理解高带宽服务器的配置与限制。
+    - title: 香港服务器 50M 带宽资料
+      url: /hongkong-server-50.html
+      description: 结合带宽规格评估业务需求。
+    - title: 服务器端口与带宽相关说明
+      url: /25-port-server.html
+      description: 了解服务器网络端口和产品规格。
+- id: pricing-deals
+  name: 价格、优惠码与购买攻略
+  en: Pricing & Deals
+  description: VPS 价格、云服务器报价、优惠码、续费价格、付款周期与购买前检查清单。
+  intro: 价格文章必须标明币种、计费周期、首购或续费、优惠适用条件和最后核对日期。优惠码可能随时失效，历史价格应明确标注为存档，不能当作当前报价。
+  keywords: [VPS 优惠码, 搬瓦工优惠码, 服务器价格, 香港 VPS 价格, 云服务器报价]
+  articles:
+    - title: 搬瓦工优惠码与产品价格资料
+      url: /bandwagonhost.html
+      description: 品牌价格与历史折扣信息，购买前需核对官网结算价。
+    - title: 香港服务器租用价格与用途
+      url: /hongkong-server-rubhs.html
+      description: 从预算、配置和业务用途判断总成本。
+    - title: 美国 VPS 价格与套餐比较
+      url: /us/cheap-usa-vps.html
+      description: 了解不同计费周期和套餐结构。
+    - title: 香港大带宽 VPS 价格参考
+      url: /large-bandwidth.html
+      description: 关注端口带宽与流量成本。
+- id: hosting-tutorials
+  name: 建站、运维与安全教程
+  en: Hosting Tutorials
+  description: Linux 服务器管理、WordPress 建站、网站迁移、备份、监控与基础安全。
+  intro: 教程内容应注明适用系统版本、软件版本、执行前提和回滚方法。涉及命令时解释作用与风险，避免直接复制不明脚本；重要操作前先备份并在测试环境验证。
+  keywords: [服务器教程, VPS 教程, Linux 运维, WordPress 主机, 网站迁移, 服务器安全]
+  articles:
+    - title: WordPress 托管主机选择
+      url: /wordpress-virtual-host.html
+      description: 了解 WordPress 网站托管方案和购买要点。
+    - title: 虚拟主机选购与基础知识
+      url: /virtual.html
+      description: 比较共享主机资源、限制和续费价格。
+    - title: VPS 托管静态资源的应用场景
+      url: /hongkong-server-video-site.html
+      description: 理解图片、静态文件和服务器托管的关系。
+    - title: 香港服务器常见应用场景
+      url: /hongkong-server-application-classification.html
+      description: 从实际用途选择合适的主机类型。
+- id: storage-cdn
+  name: 云存储、CDN 与域名
+  en: Storage, CDN & Domains
+  description: 对象存储、网盘、CDN、静态资源、域名与网站基础设施服务。
+  intro: 网站基础设施不只有计算实例。静态资源、对象存储、CDN、域名解析和备份方案会共同影响访问速度、成本和可用性。比较服务时要看请求计费、出网流量、存储容量、回源规则和数据取回费用。
+  keywords: [对象存储, 云存储, CDN, 静态资源托管, 域名服务]
+  articles:
+    - title: 云存储与网盘平台比较
+      url: /best-cloud-storage.html
+      description: 了解云存储平台、对象存储和网盘的差异。
+    - title: 香港 VPS 托管静态资源
+      url: /hongkong-server-video-site.html
+      description: 了解图片和静态资源托管的架构选择。
+    - title: 网站主机与域名托管基础
+      url: /wordpress-virtual-host.html
+      description: 从网站部署角度理解主机和域名服务。
