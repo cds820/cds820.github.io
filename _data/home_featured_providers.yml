@@ -1,0 +1,179 @@
+# 首页展示名单：手动控制顺序与卡片文案
+# 只显示这里列出的前 25 家；想更换品牌，修改 provider_id 并同步调整展示信息即可。
+# provider_id 对应 _providers/ 下的文件名（不含 .md）。
+# url、display_name、summary、category、regions、logo_text 均可手动编辑。
+- provider_id: bandwagonhost
+  display_name: 搬瓦工 BandwagonHost
+  logo_text: BW
+  category: VPS 主机
+  regions: [美国, 香港, 日本, 欧洲]
+  summary: 海外 VPS 品牌资料，重点整理不同机房、网络线路、套餐配置与优惠入口。
+  label: 海外 VPS
+- provider_id: dogyun
+  display_name: 狗云 DogYun
+  logo_text: DY
+  category: 云服务器
+  regions: [香港, 日本, 韩国, 美国]
+  summary: 收录 VPS、云服务器及独立服务器相关产品信息，方便比较地区与配置。
+  label: 云服务器
+- provider_id: vultr
+  display_name: Vultr
+  logo_text: V
+  category: 云服务器
+  regions: [美国, 日本, 新加坡, 欧洲]
+  summary: 全球云计算平台，整理实例类型、数据中心地区、计费方式与部署信息。
+  label: 全球云
+- provider_id: hostinger
+  display_name: Hostinger
+  logo_text: H
+  category: 虚拟主机
+  regions: [全球, 欧洲, 美国, 亚洲]
+  summary: 收录网站托管、WordPress 主机及云主机相关产品和优惠信息。
+  label: 建站主机
+- provider_id: alibaba-cloud
+  display_name: 阿里云 Alibaba Cloud
+  logo_text: 阿
+  category: 云服务器
+  regions: [中国, 亚洲, 欧洲, 美洲]
+  summary: 整理云服务器、轻量应用服务器、对象存储及全球云产品资料。
+  label: 云计算
+- provider_id: tencent-cloud
+  display_name: 腾讯云
+  logo_text: 腾
+  category: 云服务器
+  regions: [中国, 亚洲, 全球]
+  summary: 收录云服务器、轻量应用服务器、CDN 与云基础设施产品信息。
+  label: 云计算
+- provider_id: huawei-cloud
+  display_name: 华为云
+  logo_text: 华
+  category: 云服务器
+  regions: [中国, 亚洲, 欧洲, 全球]
+  summary: 整理云计算、弹性云服务器、存储与网络产品的选购资料。
+  label: 云计算
+- provider_id: baidu-cloud
+  display_name: 百度智能云
+  logo_text: 百
+  category: 云服务器
+  regions: [中国]
+  summary: 收录云服务器、云存储和人工智能云基础设施相关产品信息。
+  label: 云计算
+- provider_id: cloudcone
+  display_name: CloudCone
+  logo_text: CC
+  category: VPS 主机
+  regions: [美国]
+  summary: 整理美国 VPS 与云主机套餐、机房信息、配置和计费方式。
+  label: 美国 VPS
+- provider_id: dmit
+  display_name: DMIT
+  logo_text: DM
+  category: VPS 主机
+  regions: [香港, 美国,日本]
+  summary: 收录 VPS 产品、网络线路、机房地区与套餐选购资料。
+  label: 精品线路
+- provider_id: gigsgigscloud
+  display_name: GigsGigsCloud
+  logo_text: GG
+  category: VPS 主机
+  regions: [香港, 新加坡, 马来西亚]
+  summary: 整理亚洲 VPS 与云服务器节点、线路特点及产品资料。
+  label: 亚洲节点
+- provider_id: hawkhost
+  display_name: HawkHost
+  logo_text: HH
+  category: 虚拟主机
+  regions: [美国, 加拿大, 新加坡, 欧洲]
+  summary: 收录虚拟主机、云主机和网站托管相关产品信息。
+  label: 网站托管
+- provider_id: hostkvm
+  display_name: HostKVM
+  logo_text: HK
+  category: VPS 主机
+  regions: [香港, 美国, 日本]
+  summary: 整理 VPS 与服务器产品类型、机房地区和购买注意事项。
+  label: VPS 主机
+- provider_id: interserver
+  display_name: InterServer
+  logo_text: IS
+  category: 主机与服务器
+  regions: [美国]
+  summary: 收录美国主机、VPS 与独立服务器产品及套餐信息。
+  label: 美国主机
+- provider_id: jtti
+  display_name: JTTI
+  logo_text: JT
+  category: 云服务器
+  regions: [香港, 中国, 美国, 新加坡]
+  summary: 整理云服务器、海外服务器、机房线路与网络资源信息。
+  label: 海外云
+- provider_id: kuaicloud
+  display_name: 快云科技
+  logo_text: 快
+  category: 云服务器
+  regions: [中国, 香港]
+  summary: 收录云服务器及相关主机产品信息，便于查看配置和服务范围。
+  label: 云服务器
+- provider_id: lightnode
+  display_name: LightNode
+  logo_text: LN
+  category: 云服务器
+  regions: [全球, 亚洲, 欧洲, 美洲]
+  summary: 整理全球云服务器节点、实例配置、计费与部署相关信息。
+  label: 全球云
+- provider_id: qingcloud
+  display_name: 青云 QingCloud
+  logo_text: 青
+  category: 云服务器
+  regions: [中国]
+  summary: 收录云计算、云主机、存储和企业基础设施产品资料。
+  label: 企业云
+- provider_id: qiyi-interactive
+  display_name: 七一互动
+  logo_text: 71
+  category: IDC 服务
+  regions: [中国, 香港]
+  summary: 整理 IDC 主机及服务器相关产品信息和服务商资料。
+  label: IDC 服务
+- provider_id: qunying-cloud
+  display_name: 群英网络
+  logo_text: 群
+  category: IDC 服务
+  regions: [中国, 香港]
+  summary: 收录服务器与云计算相关产品、线路和服务信息。
+  label: IDC 服务
+- provider_id: raksmart
+  display_name: RAKsmart
+  logo_text: RK
+  category: 独立服务器
+  regions: [美国, 香港, 日本, 新加坡]
+  summary: 整理独立服务器、VPS、云服务器和多地区机房产品资料。
+  label: 独立服务器
+- provider_id: sugarhosts
+  display_name: SugarHosts
+  logo_text: SH
+  category: VPS 与主机
+  regions: [香港, 美国, 欧洲]
+  summary: 收录 VPS、虚拟主机和海外建站主机产品及线路信息。
+  label: 海外主机
+- provider_id: ucloud
+  display_name: UCloud
+  logo_text: U
+  category: 云服务器
+  regions: [中国, 亚洲, 全球]
+  summary: 整理云主机、云存储、网络及全球云计算产品信息。
+  label: 云计算
+- provider_id: west.cn
+  display_name: 西部数码
+  logo_text: 西
+  category: 云服务器与主机
+  regions: [中国]
+  summary: 收录云服务器、虚拟主机、域名与网站基础设施产品信息。
+  label: 国内主机
+- provider_id: yecaoyun
+  display_name: 野草云
+  logo_text: 野
+  category: VPS 主机
+  regions: [香港, 美国, 日本]
+  summary: 整理 VPS 与海外服务器产品、机房地区和套餐选购信息。
+  label: VPS 主机
