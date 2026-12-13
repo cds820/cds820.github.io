@@ -253,3 +253,11 @@ img { max-width: 100%; height: auto; }
 @media(max-width:800px){.provider-directory{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.provider-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){.provider-directory{grid-template-columns:1fr}}
+
+/* Restored provider directory section layout */
+.filter-heading{margin:20px 0 0;font-size:13px;font-weight:750;color:var(--ink)}
+.directory-submit{margin:42px 0 0;padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,#f5f8fc,#fff)}
+.directory-submit h2{margin:0 0 8px;font-size:21px;line-height:1.35}
+.directory-submit p{margin:0 0 18px;color:var(--muted);font-size:13px}
+.directory-submit .button{min-height:42px}
+@media(min-width:1101px){.provider-directory{grid-template-columns:repeat(6,minmax(0,1fr))}}
