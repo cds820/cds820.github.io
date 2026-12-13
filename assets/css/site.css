@@ -239,3 +239,17 @@ img { max-width: 100%; height: auto; }
 @media(max-width:900px){.home-provider-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.provider-directory{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.home-provider-grid,.provider-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.home-provider-grid,.provider-directory{grid-template-columns:1fr}.home-provider-card{min-height:0}}
+
+
+/* Compact provider directory: six brands per row, official links only */
+.provider-directory{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.directory-card{min-height:142px;padding:16px;align-items:flex-start;justify-content:flex-start}
+.directory-card-top{margin-bottom:10px}
+.directory-card h2{margin:0 0 12px;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.directory-card .official-site-link{display:inline-flex;align-items:center;margin-top:auto;color:var(--blue);font-size:12px;font-weight:750}
+.directory-card .official-site-link:hover{text-decoration:underline}
+.directory-card .official-site-missing{margin-top:auto;color:#98a3b4;font-size:11px}
+@media(max-width:1100px){.provider-directory{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:800px){.provider-directory{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.provider-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.provider-directory{grid-template-columns:1fr}}
