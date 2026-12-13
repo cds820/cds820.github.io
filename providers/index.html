@@ -1,13 +1,13 @@
 ---
 layout: base
 title: 全球 IDC 服务商目录｜VPS、云服务器、独立服务器品牌导航
-description: 浏览全球 IDC 服务商目录，按产品类型和机房地区查找品牌，直接访问服务商官方网站。
+description: 浏览全球 IDC 服务商目录，按产品类型和机房地区查找品牌，直接查看品牌资料或访问官方网站。
 ---
 <section class="page-hero">
   <div class="container">
     <span class="eyebrow">GLOBAL IDC PROVIDER DIRECTORY</span>
     <h1>全球 IDC 服务商目录</h1>
-    <p>集中查找 VPS、云服务器、独立服务器、虚拟主机与数据中心服务商，按产品类型或机房地区筛选，直接访问品牌官方网站。</p>
+    <p>集中查找 VPS、云服务器、独立服务器、虚拟主机与数据中心服务商，按产品类型和机房地区筛选，进入品牌页面查看详细资料。</p>
   </div>
 </section>
 <section class="section">
@@ -15,23 +15,20 @@ description: 浏览全球 IDC 服务商目录，按产品类型和机房地区�
     <div class="directory-tools">
       <label for="provider-search">搜索服务商品牌</label>
       <input id="provider-search" type="search" placeholder="输入品牌名称、产品或地区…" autocomplete="off">
-      <h2 class="filter-heading">按产品类型筛选</h2>
+      <h2 class="filter-heading">产品类型</h2>
       <div class="directory-filters">
-        <button class="filter-chip is-active" data-filter="all">全部</button>
+        <button class="filter-chip is-active" data-filter="all">全部品牌</button>
         <button class="filter-chip" data-filter="VPS">VPS</button>
         <button class="filter-chip" data-filter="Cloud">云服务器</button>
         <button class="filter-chip" data-filter="Dedicated">独立服务器</button>
         <button class="filter-chip" data-filter="Hosting">虚拟主机</button>
-        <button class="filter-chip" data-filter="Colocation">机房托管</button>
+        <button class="filter-chip" data-filter="Colocation">机柜托管</button>
       </div>
-      <h2 class="filter-heading">按机房地区筛选</h2>
+      <h2 class="filter-heading">机房地区</h2>
       <div class="directory-filters region-filters">
-        <button class="filter-chip is-active" data-region="all">全部地区</button>
-        <button class="filter-chip" data-region="香港">香港</button>
-        <button class="filter-chip" data-region="美国">美国</button>
-        <button class="filter-chip" data-region="日本">日本</button>
-        <button class="filter-chip" data-region="中国大陆">中国大陆</button>
+        <button class="filter-chip is-active" data-region="all">全球</button>
         <button class="filter-chip" data-region="欧洲">欧洲</button>
+        <button class="filter-chip" data-region="美国">美国</button>
         <button class="filter-chip" data-region="亚洲">亚洲</button>
       </div>
       <p class="directory-count" id="directory-count">当前收录 <strong>{{ site.providers | size }}</strong> 家服务商</p>
@@ -39,22 +36,31 @@ description: 浏览全球 IDC 服务商目录，按产品类型和机房地区�
     <div class="provider-directory" id="provider-directory">
       {% assign sorted_providers = site.providers | sort: "name" %}
       {% for provider in sorted_providers %}
-      <article class="directory-card" data-category="{{ provider.category | default: 'Other' | escape }}" data-products="{{ provider.products | join: '|' | escape }}" data-regions="{{ provider.regions | join: '|' | escape }}" data-search="{{ provider.name | downcase | escape }} {{ provider.products | join: ' ' | downcase | escape }} {{ provider.regions | join: ' ' | downcase | escape }}">
+      {% assign region_text = provider.regions | join: '|' %}
+      {% assign region_groups = '' %}
+      {% if region_text contains '全球' or region_text contains '全世界' %}{% assign region_groups = region_groups | append: '|全球' %}{% endif %}
+      {% if region_text contains '欧洲' or region_text contains '荷兰' or region_text contains '英国' or region_text contains '德国' or region_text contains '法国' or region_text contains '波兰' %}{% assign region_groups = region_groups | append: '|欧洲' %}{% endif %}
+      {% if region_text contains '美国' or region_text contains '美洲' or region_text contains '加拿大' %}{% assign region_groups = region_groups | append: '|美国' %}{% endif %}
+      {% if region_text contains '亚洲' or region_text contains '香港' or region_text contains '日本' or region_text contains '新加坡' or region_text contains '中国' or region_text contains '韩国' or region_text contains '菲律宾' or region_text contains '澳大利亚' or region_text contains '亚太' %}{% assign region_groups = region_groups | append: '|亚洲' %}{% endif %}
+      <article class="directory-card" data-category="{{ provider.category | default: 'Other' | escape }}" data-products="{{ provider.products | join: '|' | escape }}" data-regions="{{ region_groups | escape }}" data-search="{{ provider.name | downcase | escape }} {{ provider.products | join: ' ' | downcase | escape }} {{ provider.regions | join: ' ' | downcase | escape }}">
         <div class="directory-card-top"><span class="provider-logo">{{ provider.name | slice: 0, 2 | upcase }}</span></div>
         <h2>{{ provider.name | escape }}</h2>
-        {% if provider.official_url and provider.official_url != "" %}
-        <a class="official-site-link" href="{{ provider.official_url }}" target="_blank" rel="nofollow noopener">访问官方网站 ↗</a>
-        {% else %}
-        <span class="official-site-missing">官网链接暂缺</span>
-        {% endif %}
+        <div class="provider-card-meta">
+          {% for region in provider.regions %}<span>{{ region | escape }}</span>{% endfor %}
+        </div>
+        <div class="card-actions">
+          <a class="text-link" href="{{ provider.url | relative_url }}">查看品牌资料 →</a>
+          {% if provider.official_url and provider.official_url != "" %}
+          <a class="official-site-link" href="{{ provider.official_url }}" target="_blank" rel="nofollow noopener">官网 ↗</a>
+          {% endif %}
+        </div>
       </article>
       {% endfor %}
     </div>
     <p class="empty-directory" id="empty-directory" hidden>没有找到匹配的服务商。试试其他关键词或筛选条件。</p>
-    <nav class="directory-pagination" id="directory-pagination" aria-label="服务商目录分页"></nav>
     <div class="directory-submit">
-      <h2>你是 IDC 服务商？</h2>
-      <p>欢迎提交品牌资料或广告合作需求。新增品牌只需添加一份资料文件，即可收录到服务商目录。</p>
+      <h2>品牌资料持续更新</h2>
+      <p>旧站历史记录会逐步补全当前官网、线路测试、套餐参数、价格和优惠信息。未核实的项目会明确标记，不将历史价格当作现价。</p>
       <a class="button button-primary" href="{{ '/advertise/' | relative_url }}">品牌收录与广告合作 →</a>
     </div>
   </div>
@@ -67,46 +73,29 @@ document.addEventListener("DOMContentLoaded",function(){
   const regions=[...document.querySelectorAll("[data-region]")];
   const empty=document.getElementById("empty-directory");
   const count=document.getElementById("directory-count");
-  const pager=document.getElementById("directory-pagination");
   const params=new URLSearchParams(location.search);
   let type=params.get("type")||"all", region=params.get("region")||"all";
   if(!["all","VPS","Cloud","Dedicated","Hosting","Colocation"].includes(type)) type="all";
-  let currentPage=Math.max(1,parseInt(params.get("page")||"1",10)||1);
-  const perPage=100;
+  if(!["all","欧洲","美国","亚洲"].includes(region)) region="all";
   function render(){
     const q=(input.value||"").trim().toLowerCase();
-    const filtered=cards.filter(c=>{
+    let visible=0;
+    cards.forEach(c=>{
       const products=(c.dataset.products||"").split("|");
       const category=c.dataset.category||"";
-      return (type==="all"||products.includes(type)||category===type) &&
-        (region==="all"||(c.dataset.regions||"").includes(region)) &&
+      const ok=(type==="all"||products.includes(type)||category===type) &&
+        (region==="all"||(c.dataset.regions||"").split("|").includes(region)) &&
         (c.dataset.search||"").includes(q);
+      c.hidden=!ok;if(ok)visible++;
     });
-    const pageCount=Math.max(1,Math.ceil(filtered.length/perPage));
-    if(currentPage>pageCount) currentPage=1;
-    const visible=new Set(filtered.slice((currentPage-1)*perPage,currentPage*perPage));
-    cards.forEach(c=>c.hidden=!visible.has(c));
-    empty.hidden=filtered.length>0;
-    count.innerHTML="当前筛选 <strong>"+filtered.length+"</strong> 家服务商";
+    empty.hidden=visible>0;
+    count.innerHTML="当前收录 <strong>"+visible+"</strong> 家服务商";
     types.forEach(b=>b.classList.toggle("is-active",b.dataset.filter===type));
     regions.forEach(b=>b.classList.toggle("is-active",b.dataset.region===region));
-    pager.innerHTML="";
-    if(pageCount>1){
-      const add=(label,page,disabled,active)=>{
-        const a=document.createElement("a");a.textContent=label;
-        const next=new URLSearchParams();if(type!=="all")next.set("type",type);if(region!=="all")next.set("region",region);if(page>1)next.set("page",String(page));
-        a.href=disabled?"#":location.pathname+(next.toString()?"?"+next.toString():"");
-        if(disabled){a.setAttribute("aria-disabled","true");a.tabIndex=-1;}
-        if(active)a.setAttribute("aria-current","page");pager.appendChild(a);
-      };
-      add("上一页",currentPage-1,currentPage===1,false);
-      for(let p=1;p<=pageCount;p++)add(String(p),p,false,p===currentPage);
-      add("下一页",currentPage+1,currentPage===pageCount,false);
-    }
   }
-  input.addEventListener("input",()=>{currentPage=1;render();});
-  types.forEach(b=>b.addEventListener("click",()=>{type=b.dataset.filter;currentPage=1;render();}));
-  regions.forEach(b=>b.addEventListener("click",()=>{region=b.dataset.region;currentPage=1;render();}));
+  input.addEventListener("input",render);
+  types.forEach(b=>b.addEventListener("click",()=>{type=b.dataset.filter;render();}));
+  regions.forEach(b=>b.addEventListener("click",()=>{region=b.dataset.region;render();}));
   render();
 });
 </script>
